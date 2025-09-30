@@ -5,12 +5,13 @@
 	<description>Exclude certain directories</description>
 	<licence>AGPL</licence>
 	<author>Guy Elsmore-Paddock</author>
-	<version>1.0.0-beta</version>
+	<version>1.0.2-beta</version>
 	<namespace>Files_ExcludeDirs</namespace>
 	<dependencies>
-		<nextcloud min-version="10" max-version="23" />
+		<nextcloud min-version="10" max-version="32" />
 	</dependencies>
 	<types>
 		<filesystem/>
 	</types>
+	<bootstrap>OCA\Files_ExcludeDirs\AppInfo\Application</bootstrap>
 </info>
